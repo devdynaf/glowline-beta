@@ -2,52 +2,34 @@
 
 ### Your music, with lyrics that glow.
 
-Glowline brings your music to life with beautifully animated, synchronised lyrics and album artwork.
+Glowline displays synchronised lyrics alongside album artwork for the music you're playing.
 
-**Currently in Beta · Free to use**
+**Free · Beta**
 
----
+## Features
 
-## ✨ Features
+- **macOS:** 8 lyric styles, including Karaoke, Poster, Chat and Cards, plus full-screen, screensaver, live wallpaper and lock-screen experiences.
+- **Windows:** Poster, Karaoke and Chat modes with full-screen support.
+- **Lyrics:** Powered by [LRCLIB](https://lrclib.net/). Some songs may not have synced lyrics.
 
-- **8 lyric styles on macOS** – Karaoke, Poster, Chat, Cards and more.
-- **3 lyric styles on Windows** – Karaoke, Poster and Chat.
-- **Live lyrics** – Follow along with your music.
-- **Album artwork** – Enjoy your music visually.
-- **Multiple viewing experiences** – Full-screen mode on both platforms, plus screensaver, live wallpaper and lock-screen support on macOS.
+## Downloads
 
-## 💻 Compatibility
+Download the latest beta from **[GitHub Releases](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases/latest)**.
 
-| Platform | Requirements | Features |
-|---|---|---|
-| macOS | macOS 13+ | All 8 styles |
-| Windows | Windows 10/11 | 3 styles |
+- **Mac:** `Glowline-beta-mac.dmg` — open the disk image and drag Glowline into Applications.
+- **Windows:** `Glowline-beta-windows.exe` — download and run the application.
 
-**Music support:** Spotify and Apple Music on macOS.
+## Requirements
 
-## ⬇️ Download
+- macOS 13 or later
+- Windows 10 or 11
+- Spotify or Apple Music on macOS
 
-Get the latest version from the [Glowline Releases](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/releases) page.
+## Beta notice
 
-Choose the installer for your operating system.
+Glowline is still being tested. You may encounter bugs, syncing issues or unsupported songs. If something breaks, [report an issue](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/issues).
 
-## 🎵 Lyrics
-
-Glowline uses [LRCLIB](https://lrclib.net/) to retrieve lyrics. Not every song may have available lyrics.
-
-## 🧪 Beta Notice
-
-Glowline is currently in beta. You may encounter bugs, syncing issues or unsupported songs.
-
-Found something broken? Your feedback helps make Glowline better!
-
-## 🐛 Report Issues
-
-Found a bug or have a suggestion? [Open an issue](https://github.com/pradyumnpradeepvarrier-ai/glowline-beta/issues).
-
-## ❤️ Support
-
-If you enjoy Glowline, share it with someone who loves music!
+**Note:** These beta builds may show operating-system security warnings because they are not signed/notarised for public distribution.
 
 ---
 
